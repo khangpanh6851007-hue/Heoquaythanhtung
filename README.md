@@ -1,34 +1,33 @@
-# 🐖 WEBSITE HEO QUAY THANH TÙNG - VĨNH LONG (2026)
+# Heo Quay Thanh Tùng — GitHub Pages 2026
 
-> Website giới thiệu dịch vụ Heo Quay Nguyên Con, đặt đám tiệc, đám hỏi, đám cưới chuẩn giao diện Web 5.0 (Glassmorphism & Neumorphism responsive).
+Website giới thiệu và đặt hàng Heo Quay Thanh Tùng.
 
----
+## Triển khai lên GitHub Pages
 
-## 📍 THÔNG TIN CỬA HÀNG
+1. Tạo một repository GitHub.
+2. Đưa mã nguồn website vào thư mục gốc của repository.
+3. Đặt file trang chủ HTML hiện tại thành `index.html`.
+4. Đặt workflow trong file `.github/workflows/deploy.yml`.
+5. Push các thay đổi lên nhánh `main`.
+6. Vào **Settings → Pages** và chọn **GitHub Actions** làm nguồn triển khai.
 
-* 🏪 **Tên cửa hàng:** HEO QUAY THANH TÙNG
-* 📍 **Địa chỉ:** Ấp 3, Quốc lộ 60, Xã Mỏ Cày, Tỉnh Vĩnh Long
-* 📞 **Hotline/Zalo:** `0383 563 137` - `0963 533 827`
-* 🛵 **Dịch vụ:** 
-  * Cung cấp heo quay nguyên con (đủ mọi loại ký).
-  * Nhận đặt heo quay đám tiệc, đám cưới, đám hỏi, tân gia, cúng khai trương.
-  * Giao hàng nhanh tận nơi khu vực Vĩnh Long & lân cận.
+Sau mỗi lần push lên `main`, GitHub Actions sẽ tự động xây dựng và triển khai website.
 
----
-
-## ✨ TÍNH NĂNG NỔI BẬT (WEB 5.0)
-
-* 🎨 **Giao diện hiện đại (Modern UI):** Thiết kế bo tròn, hiệu ứng kính mờ (Glassmorphism) chuẩn xu hướng 2026.
-* 📱 **Tương thích mọi thiết bị (Responsive):** Hiển thị hoàn hảo trên điện thoại (iOS, Android), máy tính bảng và PC.
-* ✍️ **Đăng bài & Upload ảnh trực tiếp:** Tích hợp form đăng tin tức/hình ảnh thực tế ngay trên website, lưu tự động bằng `LocalStorage` trên trình duyệt.
-* 📞 **Nút gọi nhanh (Floating Call Button):** Giúp khách hàng bấm gọi trực tiếp cho chủ shop ngay trên điện thoại.
-* ⚡ **Tối ưu tốc độ:** Code thuần HTML/CSS/JS siêu nhẹ, không cần cài đặt Node.js hay Database phức tạp.
-
----
-
-## 🛠️ CẤU TRÚC DỰ ÁN
+## Cấu trúc tối thiểu
 
 ```text
-heoquaythanhtung/
-├── index.html       # Mã nguồn chính (HTML + CSS + JavaScript)
-└── README.md        # Tài liệu hướng dẫn dự án
+.
+├── index.html
+├── README.md
+└── .github/
+    └── workflows/
+        └── deploy.yml
+```
+
+## Lưu ý
+
+- `README.md` đặt tại thư mục gốc repository.
+- `deploy.yml` phải nằm đúng tại `.github/workflows/deploy.yml`.
+- File HTML trang chủ phải có tên `index.html`.
+- Nếu website dùng ảnh hoặc tài nguyên riêng, hãy đưa các tài nguyên đó vào repository và giữ nguyên đường dẫn tham chiếu trong HTML.
+- Các tính năng lưu dữ liệu bằng trình duyệt (local storage) chỉ lưu trên thiết bị/trình duyệt hiện tại; GitHub Pages không cung cấp cơ sở dữ liệu hoặc đồng bộ đơn hàng.

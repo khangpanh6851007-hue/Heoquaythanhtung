@@ -1,485 +1,123 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Heo Quay Thanh Tùng - Mỏ Cày, Vĩnh Long</title>
-    <!-- FontAwesome & Google Fonts -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
-    
-    <style>
-        :root {
-            --primary: #e63946;
-            --primary-dark: #b81d24;
-            --accent: #ffb703;
-            --bg-glass: rgba(255, 255, 255, 0.85);
-            --shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
-            --radius: 20px;
-        }
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#64120f"><meta name="description" content="Heo Quay Thanh Tùng - heo quay nguyên con, phục vụ cưới hỏi, đám tiệc, cúng khai trương tại Mỏ Cày, Vĩnh Long.">
+<title>Heo Quay Thanh Tùng | VIP Luxury 2027 - Mỏ Cày, Vĩnh Long</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--red:#811f19;--red2:#a92b20;--gold:#e8b95e;--gold2:#f6d994;--ink:#211b18;--muted:#766d66;--cream:#fffaf1;--paper:#fff;--line:#eee4d5;--shadow:0 18px 50px #3b211414;--radius:22px}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:90px}body{font-family:'Be Vietnam Pro',sans-serif;color:var(--ink);background:var(--cream);line-height:1.7}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}.container{width:min(1160px,92%);margin:auto}.topbar{background:#2a1712;color:#f8e8c7;font-size:13px;padding:8px 0}.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.topbar i{color:var(--gold);margin-right:6px}.header{position:sticky;top:0;z-index:50;background:#fffaf1ed;backdrop-filter:blur(14px);border-bottom:1px solid #eadfce}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;color:var(--red);font-weight:900;letter-spacing:.3px}.brand-mark{width:46px;height:46px;border-radius:15px;background:linear-gradient(145deg,var(--red),#45110d);color:var(--gold2);display:grid;place-items:center;font-size:22px;box-shadow:0 8px 20px #811f1930}.brand small{display:block;font-size:10px;letter-spacing:2px;color:#8e7766;font-weight:700}.navlinks{display:flex;align-items:center;gap:27px;list-style:none;font-size:14px;font-weight:700}.navlinks a:hover{color:var(--red2)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:999px;padding:13px 21px;background:var(--red);color:white;font-weight:800;cursor:pointer;transition:.2s;box-shadow:0 8px 20px #811f1925}.nav-cta:hover,.btn:hover{background:var(--red2);transform:translateY(-2px)}.menu-toggle{display:none;border:1px solid var(--line);background:white;border-radius:12px;padding:10px 13px;color:var(--red)}
+.hero{position:relative;overflow:hidden;color:white;background:linear-gradient(90deg,#1d100df2 0%,#30150dd9 48%,#35170d75 100%),url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=2000&q=85') center/cover;min-height:570px;display:flex;align-items:center}.hero:after{content:'';position:absolute;inset:auto -8% -130px auto;width:430px;height:300px;border:1px solid #e8b95e55;border-radius:50%;transform:rotate(-20deg)}.hero-inner{position:relative;z-index:1;padding:90px 0;max-width:720px}.eyebrow{color:var(--gold2);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:12px}.hero h1{font:800 clamp(42px,6vw,72px)/1.12 'Playfair Display',serif;margin:18px 0;color:#fff7e8}.hero h1 span{color:var(--gold2)}.hero p{max-width:610px;color:#f3e6d8;font-size:17px;margin-bottom:28px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn-gold{background:linear-gradient(135deg,#f4d58f,#dba944);color:#3b2112;box-shadow:0 9px 25px #dba94435}.btn-outline{border:1px solid #ffffff80;background:#ffffff12;box-shadow:none}.hero-note{margin-top:32px;display:flex;gap:22px;flex-wrap:wrap;color:#f5e7d6;font-size:13px}.hero-note i{color:var(--gold2);margin-right:7px}.trust-strip{background:#fff;box-shadow:var(--shadow);position:relative;margin-top:-35px;z-index:2;border-radius:18px;padding:23px 28px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.trust-item{display:flex;align-items:center;justify-content:center;gap:13px}.trust-item i{font-size:25px;color:var(--red)}.trust-item strong{display:block;font-size:14px}.trust-item small{color:var(--muted);font-size:12px}.section{padding:88px 0}.section.alt{background:#f7efe3}.section-head{text-align:center;max-width:700px;margin:0 auto 42px}.kicker{color:var(--red2);font-size:12px;letter-spacing:2.5px;text-transform:uppercase;font-weight:900}.section-head h2{font:800 clamp(30px,4vw,43px)/1.2 'Playfair Display',serif;margin:10px 0 13px}.section-head p{color:var(--muted)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-photo{min-height:420px;border-radius:28px;background:linear-gradient(0deg,#24100b22,#24100b00),url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=85') center/cover;box-shadow:var(--shadow);position:relative}.photo-label{position:absolute;bottom:22px;left:22px;background:#fffaf1ed;padding:15px 20px;border-radius:15px;color:var(--red);font-weight:800}.about-copy h2{font:800 39px/1.2 'Playfair Display',serif;margin:12px 0 18px}.about-copy p{color:var(--muted);margin-bottom:15px}.checklist{list-style:none;display:grid;gap:12px;margin:22px 0}.checklist i{color:#b17b27;margin-right:9px}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.service{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow);transition:.25s}.service:hover{transform:translateY(-6px);border-color:#e3c88f}.service-icon{width:58px;height:58px;display:grid;place-items:center;border-radius:18px;background:#f8edda;color:var(--red);font-size:25px;margin-bottom:20px}.service h3{font-size:19px;margin-bottom:9px}.service p{color:var(--muted);font-size:14px}.order-banner{background:linear-gradient(110deg,#641812,#9a2b20);border-radius:28px;padding:42px;color:white;display:flex;align-items:center;justify-content:space-between;gap:25px;overflow:hidden;position:relative}.order-banner:after{content:'✦';position:absolute;font-size:220px;color:#ffffff0c;right:25%;top:-90px}.order-banner h2{font:800 32px 'Playfair Display',serif}.order-banner p{color:#f1dcd1;margin-top:8px}.order-banner .btn{position:relative;z-index:1;white-space:nowrap}
+.gallery-tools{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:-15px 0 28px}.filter{border:1px solid var(--line);background:white;color:var(--muted);padding:9px 17px;border-radius:999px;cursor:pointer;font-weight:700}.filter.active,.filter:hover{background:var(--red);color:white;border-color:var(--red)}.posts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:23px}.post-card{background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);transition:.2s}.post-card:hover{transform:translateY(-5px)}.post-image{width:100%;height:230px;object-fit:cover;display:block;cursor:zoom-in;background:#eee}.post-body{padding:21px}.post-body h3{font-size:17px;line-height:1.45;margin-bottom:8px}.post-body p{font-size:13px;color:var(--muted);white-space:pre-wrap}.post-date{display:block;margin-top:14px;color:#a18c78;font-size:11px}.empty{text-align:center;color:var(--muted);padding:35px;grid-column:1/-1}.contact-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:25px}.contact-card{background:linear-gradient(145deg,#681a14,#982b20);color:white;border-radius:25px;padding:34px}.contact-card h2{font:800 32px 'Playfair Display',serif;margin:8px 0 22px}.contact-line{display:flex;gap:14px;margin:20px 0;align-items:flex-start}.contact-line i{color:var(--gold2);font-size:20px;width:25px;margin-top:4px}.contact-line small{display:block;color:#edcfc2}.contact-line strong{font-size:15px}.contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.contact-actions a{padding:11px 16px;border-radius:999px;background:#ffffff18;border:1px solid #ffffff40;font-weight:700;font-size:13px}.map{border:0;width:100%;height:100%;min-height:390px;border-radius:25px;box-shadow:var(--shadow)}.admin{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow)}.admin-head{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin-bottom:18px}.admin-head h3{font-size:20px}.admin-note{background:#fff7e8;border:1px solid #f0dfbd;color:#74572a;border-radius:12px;padding:12px 14px;font-size:12px;margin-bottom:20px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:grid;gap:7px;margin-bottom:14px}.field.full{grid-column:1/-1}.field label{font-size:13px;font-weight:800}.field input,.field textarea,.field select{width:100%;padding:12px 14px;border:1px solid #e5dbce;border-radius:12px;background:#fffdf9;outline:none}.field input:focus,.field textarea:focus{border-color:#b77c37;box-shadow:0 0 0 3px #e8b95e25}.field textarea{resize:vertical}.admin-actions{display:flex;gap:10px;flex-wrap:wrap}.btn-dark{background:#30221c}.btn-light{background:#f5eee4;color:#50372b;box-shadow:none}.admin-list{margin-top:22px;border-top:1px solid var(--line);padding-top:18px}.admin-post{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid #f1eade}.admin-post img{width:55px;height:48px;object-fit:cover;border-radius:9px}.admin-post .grow{flex:1;min-width:0}.admin-post strong{display:block;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.admin-post small{color:var(--muted);font-size:11px}.delete{border:0;background:#fff0ed;color:#a52b20;border-radius:9px;padding:8px 11px;cursor:pointer}.footer{background:#211511;color:#d8c8b8;padding:38px 0 22px;text-align:center}.footer strong{color:var(--gold2)}.footer p{font-size:12px;margin-top:8px}.floating{position:fixed;right:18px;bottom:20px;z-index:40;display:grid;gap:10px}.float-btn{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;color:white;font-size:21px;box-shadow:0 8px 24px #0003}.float-call{background:#1e9c55}.float-zalo{background:#0878df;font-size:13px;font-weight:900}.to-top{position:fixed;left:18px;bottom:22px;width:42px;height:42px;border:0;border-radius:50%;background:#2d211b;color:white;display:none;z-index:30;cursor:pointer}.lightbox{position:fixed;inset:0;background:#100b09ed;display:none;align-items:center;justify-content:center;padding:25px;z-index:100}.lightbox.open{display:flex}.lightbox img{max-width:min(100%,1000px);max-height:85vh;object-fit:contain;border-radius:12px}.lightbox button{position:absolute;top:20px;right:25px;background:#ffffff20;border:0;color:white;font-size:30px;width:45px;height:45px;border-radius:50%;cursor:pointer}.toast{position:fixed;left:50%;bottom:25px;transform:translate(-50%,20px);background:#211511;color:white;padding:12px 20px;border-radius:12px;opacity:0;pointer-events:none;transition:.25s;z-index:120}.toast.show{opacity:1;transform:translate(-50%,0)}
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            scroll-behavior: smooth;
-        }
+.order-section{background:linear-gradient(180deg,#fffaf1,#f7efe3)}.order-layout{display:grid;grid-template-columns:1fr .72fr;gap:25px;align-items:stretch}.order-form-card{background:#fff;border:1px solid var(--line);border-radius:25px;padding:30px;box-shadow:var(--shadow)}.order-form-card h3{font:800 26px 'Playfair Display',serif;color:var(--red);margin-bottom:7px}.order-form-card>p{color:var(--muted);font-size:13px;margin-bottom:22px}.order-form .field{margin-bottom:13px}.order-form .field input,.order-form .field textarea,.order-form .field select{background:#fffdf9}.order-form .field textarea{min-height:92px}.order-submit{width:100%;border-radius:14px;padding:15px;font-size:15px}.order-hint{font-size:11px;color:#87776b;margin-top:12px;line-height:1.6}.order-side{border-radius:25px;padding:32px;background:linear-gradient(145deg,#641812,#982b20);color:#fff;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}.order-side:after{content:'✦';position:absolute;right:-10px;bottom:-95px;font-size:240px;color:#ffffff0c}.order-side h3{font:800 29px/1.2 'Playfair Display',serif;color:#fff3dc;margin:12px 0}.order-side p{color:#f1dcd1;font-size:14px}.order-benefits{list-style:none;display:grid;gap:15px;margin:24px 0;position:relative;z-index:1}.order-benefits li{display:flex;gap:11px;align-items:flex-start;font-size:13px}.order-benefits i{color:var(--gold2);margin-top:4px}.order-side .contact-actions{position:relative;z-index:1}.order-status{display:none;margin-top:14px;border-radius:12px;padding:13px;background:#effaf2;color:#176638;font-size:13px;overflow-wrap:anywhere}.order-status.show{display:block}.order-status textarea{width:100%;min-height:120px;margin-top:9px;padding:10px;border:1px solid #cfe5d4;border-radius:9px;background:white;color:#234}.order-status button{margin-top:8px;border:0;border-radius:9px;padding:9px 13px;background:#176638;color:#fff;font-weight:800;cursor:pointer}
+@media(max-width:850px){.order-layout{grid-template-columns:1fr}.order-side{min-height:330px}.navlinks{display:none;position:absolute;top:78px;left:0;right:0;background:var(--cream);padding:20px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:17px}.navlinks.open{display:flex}.menu-toggle{display:block}.nav-cta{display:none}.about-grid,.contact-wrap{grid-template-columns:1fr}.about-photo{min-height:330px}.services{grid-template-columns:1fr 1fr}.posts-grid{grid-template-columns:1fr 1fr}.map{min-height:320px}}
+@media(max-width:560px){.topbar .container{justify-content:center;text-align:center}.hero{min-height:550px}.hero-inner{padding:75px 0}.hero p{font-size:15px}.hero-actions .btn{width:100%}.trust-strip{grid-template-columns:1fr;margin-top:-20px;padding:18px}.trust-item{justify-content:flex-start}.section{padding:65px 0}.services,.posts-grid{grid-template-columns:1fr}.order-banner{padding:28px;display:block}.order-banner h2{font-size:27px}.order-banner .btn{margin-top:20px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.admin{padding:19px}.about-copy h2{font-size:32px}}
 
-        body {
-            background: #f8f9fa;
-            color: #2b2d42;
-            line-height: 1.6;
-        }
+/* VISUAL REFRESH 2026 — presentation only; existing content and scripts retained */
+:root{--red:#741b16;--red2:#a52c21;--gold:#d9a441;--gold2:#ffe2a0;--ink:#241713;--muted:#74665d;--cream:#fffaf2;--paper:#fff;--line:#eee2d0;--shadow:0 20px 55px rgba(56,27,13,.10);--radius:24px}
+body{background:linear-gradient(180deg,#fffaf3 0%,#fff 42%,#fffaf3 100%);letter-spacing:.005em}
+::selection{background:#f1d69e;color:#45140f}
+.topbar{background:linear-gradient(90deg,#21110d,#462016);letter-spacing:.02em}
+.header{background:rgba(255,251,244,.94);box-shadow:0 8px 30px rgba(53,25,13,.055);border-bottom-color:rgba(217,164,65,.24)}
+.nav{height:84px}.brand{font-size:15px}.brand-mark{border:1px solid rgba(255,226,160,.5);box-shadow:0 9px 24px rgba(116,27,22,.22)}
+.navlinks{gap:clamp(13px,2vw,27px)}.navlinks a{position:relative;padding:8px 0}.navlinks a:after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--gold);transition:right .22s}.navlinks a:hover:after{right:0}
+.nav-cta,.btn{border-radius:13px;box-shadow:0 10px 24px rgba(116,27,22,.17)}
+.hero{min-height:640px;background-position:center 48%;background-image:linear-gradient(90deg,rgba(24,10,7,.94) 0%,rgba(42,17,10,.82) 46%,rgba(47,19,10,.38) 100%),url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=2000&q=85')}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(22,9,6,.22),transparent 45%);pointer-events:none}
+.hero-inner{max-width:760px;padding:105px 0}.eyebrow{letter-spacing:3.4px}.hero h1{font-size:clamp(46px,6.6vw,80px);text-shadow:0 5px 28px rgba(0,0,0,.22)}.hero p{font-size:clamp(15px,1.4vw,18px);line-height:1.85}.btn-gold{background:linear-gradient(135deg,#ffe4a6,#d6a03b);color:#35180f}.btn-outline{backdrop-filter:blur(8px)}
+.trust-strip{border:1px solid #f0e3ce;box-shadow:0 20px 55px rgba(58,28,13,.11);padding:26px 30px}.trust-item i{width:52px;height:52px;display:grid;place-items:center;border-radius:17px;background:#fbf0dc;color:var(--red)}
+.section{padding:100px 0}.section.alt{background:linear-gradient(180deg,#f9f1e5,#fffaf3)}.section-head{margin-bottom:48px}.section-head h2,.about-copy h2{letter-spacing:-.025em}.kicker{letter-spacing:3px}.about-grid{gap:clamp(35px,5vw,72px)}.about-photo{border:8px solid white;box-shadow:0 24px 65px rgba(56,27,13,.15);min-height:470px}.photo-label{box-shadow:0 10px 30px rgba(40,20,10,.12)}
+.service{padding:34px;border-radius:24px;box-shadow:0 14px 40px rgba(56,27,13,.07)}.service:hover{box-shadow:0 22px 48px rgba(56,27,13,.12)}.service-icon{border:1px solid #f0dfbf;width:64px;height:64px}.service h3{letter-spacing:-.015em}
+.order-banner{background:radial-gradient(circle at 85% 10%,rgba(255,219,145,.22),transparent 32%),linear-gradient(115deg,#51130f,#92271e 65%,#702019);box-shadow:0 22px 55px rgba(86,23,16,.18);padding:clamp(30px,5vw,52px)}.order-banner h2{font-size:clamp(27px,3vw,38px);max-width:680px;line-height:1.25}
+.posts-grid{gap:26px}.post-card{border-color:#eee2d0;border-radius:23px;box-shadow:0 14px 38px rgba(56,27,13,.075)}.post-image{transition:transform .5s}.post-card:hover .post-image{transform:scale(1.035)}.post-card{isolation:isolate}.post-card .post-body{background:#fff;padding:23px}
+.order-form-card,.admin{border-radius:26px;box-shadow:0 18px 48px rgba(56,27,13,.08);border-color:#efe3d1}.order-side,.contact-card{box-shadow:0 18px 48px rgba(86,23,16,.15)}.field input,.field textarea,.field select{border-radius:13px;transition:border-color .2s,box-shadow .2s}.field input:focus,.field textarea:focus,.field select:focus{border-color:#c38a36;box-shadow:0 0 0 4px rgba(217,164,65,.14)}
+.map{border:5px solid white;box-shadow:0 18px 48px rgba(56,27,13,.12)}.admin-note{border-radius:14px}.footer{background:radial-gradient(circle at 50% 0%,#482319,#211511 58%);border-top:3px solid #b88639}.floating{right:22px;bottom:24px}.float-btn{box-shadow:0 10px 28px rgba(0,0,0,.24);transition:transform .2s}.float-btn:hover{transform:translateY(-4px) scale(1.04)}
+button:focus-visible,a:focus-visible{outline:3px solid #d9a441;outline-offset:3px}.to-top{box-shadow:0 8px 22px rgba(0,0,0,.2)}
+@media(max-width:850px){.nav{height:74px}.navlinks{top:74px;box-shadow:0 18px 28px rgba(40,20,10,.10)}.hero{min-height:590px;background-position:58% center}.section{padding:78px 0}}
+@media(max-width:560px){.topbar{font-size:11px}.hero{min-height:570px;background-position:58% center}.hero-inner{padding:76px 0}.hero h1{font-size:clamp(42px,12vw,60px)}.trust-strip{border-radius:17px}.section{padding:66px 0}.about-photo{min-height:310px;border-width:5px}.service{padding:25px}.order-form-card,.admin{padding:21px}.order-side,.contact-card{padding:26px;border-radius:21px}.floating{right:13px;bottom:14px}.float-btn{width:49px;height:49px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 
-        /* Header / Navigation */
-        header {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            background: rgba(255, 255, 255, 0.9);
-            backdrop-filter: blur(12px);
-            z-index: 1000;
-            border-bottom: 1px solid rgba(0,0,0,0.05);
-            padding: 15px 5%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
 
-        .logo {
-            font-size: 1.5rem;
-            font-weight: 800;
-            color: var(--primary);
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
+/* ===== VIP LUXURY 2027 — visual upgrade layer; existing functions preserved ===== */
+:root{
+ --red:#64120f;--red2:#8f211a;--gold:#c99a45;--gold2:#f4d995;--ink:#211714;
+ --cream:#fbf6ed;--paper:#fffdf8;--line:#eadcc6;--shadow:0 22px 65px rgba(48,20,12,.12);--radius:24px;
+}
+body{background:radial-gradient(ellipse at 8% 5%,rgba(218,180,107,.12),transparent 28%),var(--cream);letter-spacing:.005em}
+.topbar{background:linear-gradient(90deg,#180d0a,#3b1b12 50%,#180d0a);border-bottom:1px solid rgba(220,179,99,.35);letter-spacing:.035em}
+.header{background:rgba(255,251,243,.94);box-shadow:0 8px 30px rgba(42,20,12,.055);border-bottom:1px solid rgba(201,154,69,.3)}
+.brand{letter-spacing:.08em}.brand-mark{border:1px solid rgba(244,217,149,.65);box-shadow:0 8px 24px rgba(71,18,12,.25),inset 0 1px rgba(255,255,255,.2)}
+.navlinks a{position:relative;transition:color .2s}.navlinks a:after{content:"";position:absolute;left:0;right:100%;bottom:-8px;height:2px;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:right .22s}.navlinks a:hover:after{right:0}
+.nav-cta,.btn{background:linear-gradient(135deg,#6d1712,#9a2a20);border:1px solid rgba(235,194,112,.35);box-shadow:0 10px 24px rgba(91,23,16,.2),inset 0 1px rgba(255,255,255,.14)}
+.nav-cta:hover,.btn:hover{background:linear-gradient(135deg,#8b2119,#b33b2b);box-shadow:0 14px 28px rgba(91,23,16,.25)}
+.btn-gold{background:linear-gradient(135deg,#f7e4ae,#d5a34c 60%,#bd8734);border:1px solid #ffe8b3;color:#351b0e;box-shadow:0 12px 28px rgba(207,158,68,.25),inset 0 1px rgba(255,255,255,.65)}
+.btn-gold:hover{background:linear-gradient(135deg,#fff0c8,#e1b65f);color:#351b0e}
+.hero{min-height:650px;background-image:linear-gradient(90deg,rgba(20,9,7,.96) 0%,rgba(43,17,11,.83) 48%,rgba(43,17,11,.38) 100%),url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=2000&q=90');background-position:center;background-attachment:scroll}
+.hero:before{content:"";position:absolute;inset:18px;border:1px solid rgba(231,190,108,.3);border-radius:28px;pointer-events:none}
+.hero:after{width:520px;height:360px;border:1px solid rgba(232,185,94,.3);box-shadow:0 0 0 18px rgba(232,185,94,.035),0 0 0 38px rgba(232,185,94,.025)}
+.hero-inner{max-width:760px;padding:110px 0}.eyebrow{display:inline-flex;align-items:center;gap:9px}.hero .eyebrow:before{content:"✦";color:var(--gold)}
+.hero h1{letter-spacing:.015em;text-shadow:0 8px 30px rgba(0,0,0,.28)}.hero h1 span{background:linear-gradient(100deg,#fff0c5,#d8a84f 55%,#fff0c5);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:17px;line-height:1.9;color:#f4e8d9}.hero-note{gap:18px}.hero-note span{padding:8px 12px;border:1px solid rgba(244,217,149,.2);border-radius:999px;background:rgba(255,255,255,.055);backdrop-filter:blur(6px)}
+.trust-strip{border:1px solid rgba(201,154,69,.3);background:linear-gradient(135deg,#fffefa,#fff7e9);box-shadow:0 20px 50px rgba(55,27,15,.1)}.trust-item i{color:#a87528}
+.section{padding:100px 0}.section.alt{background:linear-gradient(180deg,#f5ecdd,#fbf6ed);border-top:1px solid rgba(201,154,69,.12);border-bottom:1px solid rgba(201,154,69,.12)}
+.kicker{letter-spacing:3px;color:#95631f}.section-head h2,.about-copy h2{color:#351b14;letter-spacing:-.02em}.section-head h2:after{content:"";display:block;width:58px;height:2px;margin:17px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.about-photo{border:1px solid rgba(201,154,69,.45);box-shadow:0 24px 60px rgba(48,20,12,.16)}.photo-label{border:1px solid rgba(201,154,69,.35);box-shadow:0 12px 28px rgba(38,17,10,.12)}
+.service{border-color:rgba(201,154,69,.24);background:linear-gradient(145deg,#fffefa,#fff);box-shadow:0 14px 40px rgba(48,20,12,.07)}.service:hover{box-shadow:0 22px 50px rgba(48,20,12,.13);border-color:#d4ad69}.service-icon{background:linear-gradient(145deg,#fff4d9,#f0dfbd);border:1px solid rgba(201,154,69,.28);color:#7d251a}
+.order-banner{border:1px solid rgba(244,217,149,.42);background:radial-gradient(circle at 90% 10%,rgba(239,193,103,.22),transparent 30%),linear-gradient(110deg,#45100d,#812018 58%,#5a1510);box-shadow:0 24px 60px rgba(67,17,12,.18)}
+.filter{transition:.2s;border-color:#e7d7bc}.filter.active,.filter:hover{background:linear-gradient(135deg,#651710,#98271e);border-color:#a97835;box-shadow:0 7px 18px rgba(83,22,15,.15)}
+.post-card{border:1px solid rgba(201,154,69,.22);box-shadow:0 16px 42px rgba(48,20,12,.075)}.post-card:hover{box-shadow:0 24px 52px rgba(48,20,12,.14)}.post-image{transition:transform .5s}.post-card:hover .post-image{transform:scale(1.025)}.post-card{overflow:hidden}.post-body h3{color:#3b2018}
+.order-form-card,.order-side{border:1px solid rgba(201,154,69,.25);box-shadow:0 20px 55px rgba(48,20,12,.09)}
+.field input,.field textarea,.field select{background:#fffefa;border-color:#e5d7c0;transition:border-color .2s,box-shadow .2s}.field input:focus,.field textarea:focus,.field select:focus{border-color:#c99a45;box-shadow:0 0 0 4px rgba(201,154,69,.13)}
+.order-submit{width:100%;min-height:54px}.order-side{background:radial-gradient(circle at 100% 0,rgba(241,204,131,.2),transparent 34%),linear-gradient(145deg,#4b130f,#7a1e17);border-color:rgba(231,190,108,.35)}
+.contact-card{background:radial-gradient(circle at 100% 0,rgba(241,204,131,.18),transparent 35%),linear-gradient(145deg,#4d120e,#8c241b);border:1px solid rgba(231,190,108,.38);box-shadow:0 22px 55px rgba(48,20,12,.16)}.map{border:1px solid rgba(201,154,69,.35)}
+.admin{border:1px solid rgba(201,154,69,.3);box-shadow:0 20px 55px rgba(48,20,12,.08)}.admin-note{background:#fff8e9;border-color:#e9d4a9}.btn-light{border:1px solid #ead9b9;background:linear-gradient(135deg,#fffaf0,#f4ead8)}
+.footer{background:radial-gradient(circle at 50% 0,rgba(157,95,40,.2),transparent 40%),#180e0b;border-top:1px solid rgba(201,154,69,.4)}.footer .brand-mark{background:linear-gradient(145deg,#7b2018,#35100c)}
+.float-btn{box-shadow:0 10px 28px rgba(35,13,10,.28);border:1px solid rgba(255,255,255,.4)}.to-top{background:linear-gradient(135deg,#6d1712,#a32d22);border:1px solid rgba(244,217,149,.4)}
+:focus-visible{outline:3px solid rgba(201,154,69,.65);outline-offset:3px}
+@media(max-width:760px){.hero{min-height:590px}.hero:before{inset:10px;border-radius:20px}.hero-inner{padding:88px 0}.section{padding:76px 0}.trust-strip{padding:19px 14px}.trust-item{justify-content:flex-start}.navlinks{box-shadow:0 20px 35px rgba(30,13,9,.12);border:1px solid rgba(201,154,69,.25)}.order-banner{padding:30px 24px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
-        .nav-links {
-            display: flex;
-            gap: 20px;
-            list-style: none;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: #4a5568;
-            font-weight: 600;
-            transition: 0.3s;
-        }
-
-        .nav-links a:hover {
-            color: var(--primary);
-        }
-
-        /* Hero Section */
-        .hero {
-            margin-top: 70px;
-            padding: 80px 5% 60px;
-            background: linear-gradient(135deg, #111 0%, #2a0808 100%), url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80');
-            background-blend-mode: overlay;
-            background-size: cover;
-            background-position: center;
-            color: white;
-            text-align: center;
-            border-radius: 0 0 40px 40px;
-        }
-
-        .hero h1 {
-            font-size: 2.8rem;
-            font-weight: 800;
-            margin-bottom: 15px;
-            color: var(--accent);
-        }
-
-        .hero p {
-            font-size: 1.2rem;
-            max-width: 600px;
-            margin: 0 auto 30px;
-            opacity: 0.9;
-        }
-
-        .btn-cta {
-            display: inline-flex;
-            align-items: center;
-            gap: 10px;
-            background: var(--primary);
-            color: white;
-            padding: 14px 32px;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 700;
-            box-shadow: 0 10px 20px rgba(230, 57, 70, 0.4);
-            transition: 0.3s transform;
-        }
-
-        .btn-cta:hover {
-            transform: translateY(-3px);
-        }
-
-        /* Main Container */
-        .container {
-            max-width: 1200px;
-            margin: 40px auto;
-            padding: 0 20px;
-        }
-
-        .section-title {
-            text-align: center;
-            font-size: 2rem;
-            margin-bottom: 40px;
-            position: relative;
-        }
-
-        .section-title::after {
-            content: '';
-            display: block;
-            width: 60px;
-            height: 4px;
-            background: var(--primary);
-            margin: 10px auto 0;
-            border-radius: 2px;
-        }
-
-        /* Dịch vụ Grid */
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 25px;
-            margin-bottom: 60px;
-        }
-
-        .service-card {
-            background: white;
-            padding: 30px;
-            border-radius: var(--radius);
-            box-shadow: var(--shadow);
-            text-align: center;
-            transition: 0.3s;
-            border: 1px solid rgba(0,0,0,0.03);
-        }
-
-        .service-card:hover {
-            transform: translateY(-5px);
-        }
-
-        .service-card i {
-            font-size: 2.5rem;
-            color: var(--primary);
-            margin-bottom: 20px;
-        }
-
-        /* Phần Đăng Bài (Admin Panel) */
-        .post-admin {
-            background: white;
-            padding: 30px;
-            border-radius: var(--radius);
-            box-shadow: var(--shadow);
-            margin-bottom: 60px;
-        }
-
-        .form-group {
-            margin-bottom: 15px;
-        }
-
-        .form-group label {
-            display: block;
-            font-weight: 600;
-            margin-bottom: 5px;
-        }
-
-        .form-group input, .form-group textarea {
-            width: 100%;
-            padding: 12px;
-            border: 1px solid #ddd;
-            border-radius: 10px;
-            outline: none;
-        }
-
-        .btn-submit {
-            background: #2b2d42;
-            color: white;
-            border: none;
-            padding: 12px 25px;
-            border-radius: 10px;
-            cursor: pointer;
-            font-weight: 600;
-            width: 100%;
-        }
-
-        /* Danh sách Bài Viết */
-        .posts-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-            gap: 30px;
-        }
-
-        .post-card {
-            background: white;
-            border-radius: var(--radius);
-            overflow: hidden;
-            box-shadow: var(--shadow);
-        }
-
-        .post-card img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-        }
-
-        .post-content {
-            padding: 20px;
-        }
-
-        .post-content h3 {
-            margin-bottom: 10px;
-            color: #111;
-        }
-
-        .post-content p {
-            color: #666;
-            font-size: 0.95rem;
-            margin-bottom: 15px;
-        }
-
-        .post-date {
-            font-size: 0.8rem;
-            color: #999;
-        }
-
-        /* Contact Section & Footer */
-        .contact-info {
-            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
-            color: white;
-            padding: 40px;
-            border-radius: var(--radius);
-            margin-bottom: 40px;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
-        }
-
-        .contact-item {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-        }
-
-        .contact-item i {
-            font-size: 1.8rem;
-            background: rgba(255,255,255,0.2);
-            padding: 15px;
-            border-radius: 50%;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            color: #888;
-            font-size: 0.9rem;
-        }
-
-        /* Floating Call Button */
-        .floating-call {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            background: #25d366;
-            color: white;
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
-            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
-            text-decoration: none;
-            z-index: 1000;
-            animation: pulse 2s infinite;
-        }
-
-        @keyframes pulse {
-            0% { transform: scale(1); }
-            50% { transform: scale(1.08); }
-            100% { transform: scale(1); }
-        }
-
-        @media (max-width: 768px) {
-            .hero h1 { font-size: 2rem; }
-            .nav-links { display: none; }
-        }
-    </style>
+</style>
 </head>
 <body>
+<div class="topbar"><div class="container"><span><i class="fa-solid fa-location-dot"></i>Ấp 3, QL60, Xã Mỏ Cày, Vĩnh Long</span><span><i class="fa-regular fa-clock"></i>Nhận đặt hàng mỗi ngày · Vui lòng gọi để xác nhận</span></div></div>
+<header class="header"><nav class="nav container"><a class="brand" href="#home"><span class="brand-mark"><i class="fa-solid fa-fire-burner"></i></span><span>THANH TÙNG<small>HEO QUAY TRUYỀN THỐNG</small></span></a><ul class="navlinks" id="navlinks"><li><a href="#home">Trang chủ</a></li><li><a href="#about">Giới thiệu</a></li><li><a href="#services">Dịch vụ</a></li><li><a href="#news">Hình ảnh</a></li><li><a href="#order">Đặt hàng</a></li><li><a href="#contact">Liên hệ</a></li></ul><a class="nav-cta" href="tel:0383563137"><i class="fa-solid fa-phone"></i> 0383 563 137</a><button class="menu-toggle" id="menuToggle" aria-label="Mở menu"><i class="fa-solid fa-bars"></i></button></nav></header>
+<main id="home"><section class="hero"><div class="container"><div class="hero-inner"><div class="eyebrow">Đậm vị truyền thống · Tròn vị yêu thương</div><h1>HEO QUAY<br><span>THANH TÙNG</span></h1><p>Heo quay nguyên con thơm ngon, lớp da vàng giòn hấp dẫn – đồng hành trong ngày cưới hỏi, đám tiệc, tân gia và lễ cúng tại Mỏ Cày, Vĩnh Long.</p><div class="hero-actions"><a class="btn btn-gold" href="#order"><i class="fa-solid fa-bag-shopping"></i> ĐẶT HÀNG NGAY</a><a class="btn btn-outline" href="#services"><i class="fa-solid fa-arrow-down"></i> KHÁM PHÁ DỊCH VỤ</a></div><div class="hero-note"><span><i class="fa-solid fa-check-circle"></i>Nhận đặt heo nguyên con</span><span><i class="fa-solid fa-check-circle"></i>Phục vụ tiệc & lễ</span><span><i class="fa-solid fa-check-circle"></i>Có giao tận nơi</span></div></div></div></section>
+<div class="container"><div class="trust-strip"><div class="trust-item"><i class="fa-solid fa-fire"></i><div><strong>Da quay vàng giòn</strong><small>Thơm ngon, hấp dẫn</small></div></div><div class="trust-item"><i class="fa-solid fa-champagne-glasses"></i><div><strong>Đủ dịp tiệc lễ</strong><small>Cưới hỏi, tân gia, khai trương</small></div></div><div class="trust-item"><i class="fa-solid fa-truck-fast"></i><div><strong>Giao hàng tận nơi</strong><small>Mỏ Cày và khu vực lân cận</small></div></div></div></div>
+<section class="section" id="about"><div class="container about-grid"><div class="about-photo"><div class="photo-label"><i class="fa-solid fa-star"></i> Hương vị cho ngày trọng đại</div></div><div class="about-copy"><div class="kicker">Về chúng tôi</div><h2>Chỉn chu trong từng món quay, trọn vẹn trong từng dịp vui</h2><p>Heo Quay Thanh Tùng chuyên cung cấp heo quay nguyên con phục vụ gia đình, đám tiệc và các dịp lễ tại Mỏ Cày, Vĩnh Long.</p><p>Chúng tôi hướng đến món ăn ngon miệng, hình thức đẹp mắt và sự thuận tiện khi khách hàng cần chuẩn bị cho ngày đặc biệt.</p><ul class="checklist"><li><i class="fa-solid fa-circle-check"></i>Nhận tư vấn kích cỡ heo theo nhu cầu</li><li><i class="fa-solid fa-circle-check"></i>Phục vụ cưới hỏi, đầy tháng, tân gia, khai trương</li><li><i class="fa-solid fa-circle-check"></i>Trao đổi trước về thời gian và địa điểm giao</li></ul><a class="btn" href="#contact">Thông tin đặt hàng <i class="fa-solid fa-arrow-right"></i></a></div></div></section>
+<section class="section alt" id="services"><div class="container"><div class="section-head"><div class="kicker">Dịch vụ của chúng tôi</div><h2>Món ngon cho mọi dịp sum vầy</h2><p>Liên hệ để được tư vấn lựa chọn phù hợp với quy mô buổi tiệc và thời gian phục vụ.</p></div><div class="services"><article class="service"><div class="service-icon"><i class="fa-solid fa-fire-flame-curved"></i></div><h3>Heo Quay Nguyên Con</h3><p>Đa dạng kích cỡ từ heo sữa đến heo lớn. Phù hợp cho tiệc gia đình, lễ cúng và các sự kiện.</p></article><article class="service"><div class="service-icon"><i class="fa-solid fa-ring"></i></div><h3>Đám Tiệc & Cưới Hỏi</h3><p>Phục vụ đám cưới, đám hỏi, tân gia, đầy tháng và những dịp quan trọng của gia đình.</p></article><article class="service"><div class="service-icon"><i class="fa-solid fa-truck-fast"></i></div><h3>Giao Hàng Tận Nơi</h3><p>Hỗ trợ giao tại Mỏ Cày, Vĩnh Long và khu vực lân cận. Vui lòng xác nhận địa chỉ khi đặt.</p></article></div></div></section>
+<section class="section"><div class="container"><div class="order-banner"><div><div class="eyebrow">Đặt trước để được phục vụ chu đáo</div><h2>Ngày vui thêm trọn vẹn với heo quay Thanh Tùng</h2><p>Gọi ngay để trao đổi kích cỡ, giá và thời gian giao hàng.</p></div><a class="btn btn-gold" href="#order"><i class="fa-solid fa-bag-shopping"></i> GỬI YÊU CẦU ĐẶT HÀNG</a></div></div></section>
+<section class="section alt" id="news"><div class="container"><div class="section-head"><div class="kicker">Khoảnh khắc & món ngon</div><h2>Hình Ảnh & Tin Tức Mới Nhất</h2><p>Một vài hình ảnh giới thiệu. Bạn có thể bổ sung ảnh thực tế của cửa hàng trong khu vực quản trị bên dưới.</p></div><div class="gallery-tools"><button class="filter active" data-filter="all">Tất cả</button><button class="filter" data-filter="sample">Hình ảnh</button><button class="filter" data-filter="news">Tin tức</button></div><div class="posts-grid" id="postsContainer"><article class="post-card" data-category="sample"><img class="post-image" src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" alt="Món quay giới thiệu" loading="lazy"><div class="post-body"><h3>Hình ảnh món quay giới thiệu</h3><p>Hình ảnh minh họa cho món quay. Vui lòng cập nhật ảnh sản phẩm thực tế để khách hàng tham khảo chính xác.</p><span class="post-date"><i class="fa-regular fa-clock"></i> Nội dung giới thiệu</span></div></article></div></div></section>
+<section class="section order-section" id="order"><div class="container"><div class="section-head"><div class="kicker">Đặt trước nhanh chóng</div><h2>Gửi Yêu Cầu Đặt Heo Quay</h2><p>Điền thông tin bên dưới. Website sẽ tạo sẵn nội dung đơn hàng để bạn gửi qua Zalo cho Heo Quay Thanh Tùng.</p></div><div class="order-layout"><div class="order-form-card"><h3><i class="fa-solid fa-clipboard-list"></i> Thông tin đặt hàng</h3><p>Các mục có dấu * là thông tin cần thiết để cửa hàng liên hệ xác nhận.</p><form class="order-form" id="customerOrderForm"><div class="form-grid"><div class="field"><label for="customerName">Họ và tên *</label><input id="customerName" name="customerName" required maxlength="80" autocomplete="name" placeholder="Tên người đặt hàng"></div><div class="field"><label for="customerPhone">Số điện thoại *</label><input id="customerPhone" name="customerPhone" type="tel" required maxlength="20" autocomplete="tel" placeholder="Số điện thoại liên hệ"></div><div class="field"><label for="orderProduct">Loại dịch vụ *</label><select id="orderProduct" name="orderProduct" required><option value="">-- Chọn nhu cầu --</option><option>Heo quay nguyên con</option><option>Heo sữa quay</option><option>Đặt tiệc cưới / đám hỏi</option><option>Tân gia / khai trương</option><option>Đầy tháng / thôi nôi</option><option>Dịch vụ khác</option></select></div><div class="field"><label for="orderSize">Kích cỡ / số lượng</label><input id="orderSize" name="orderSize" maxlength="100" placeholder="Ví dụ: heo khoảng 20 kg"></div><div class="field"><label for="orderDate">Ngày cần giao *</label><input id="orderDate" name="orderDate" type="date" required></div><div class="field"><label for="orderTime">Giờ cần giao</label><input id="orderTime" name="orderTime" type="time"></div><div class="field full"><label for="orderAddress">Địa chỉ giao hàng *</label><input id="orderAddress" name="orderAddress" required maxlength="220" autocomplete="street-address" placeholder="Ấp / xã / huyện / tỉnh"></div><div class="field full"><label for="orderNote">Yêu cầu thêm</label><textarea id="orderNote" name="orderNote" maxlength="700" placeholder="Ghi chú về kích cỡ, cách chuẩn bị, thời gian hoặc yêu cầu riêng..."></textarea></div></div><button class="btn order-submit" type="submit"><i class="fa-solid fa-paper-plane"></i> TẠO ĐƠN & GỬI QUA ZALO</button><div class="order-status" id="orderStatus" role="status" aria-live="polite"></div><div class="order-hint">Lưu ý: Đây là yêu cầu đặt hàng, chưa phải xác nhận đơn. Cửa hàng sẽ trao đổi lại để xác nhận giá, khả năng phục vụ và thời gian giao.</div></form></div><aside class="order-side"><div><div class="eyebrow">Heo Quay Thanh Tùng</div><h3>Đặt sớm – Chuẩn bị chu đáo cho ngày vui</h3><p>Gửi thông tin để cửa hàng tư vấn kích cỡ, giá và lịch giao phù hợp.</p><ul class="order-benefits"><li><i class="fa-solid fa-circle-check"></i><span>Nhận tư vấn heo quay nguyên con theo nhu cầu.</span></li><li><i class="fa-solid fa-circle-check"></i><span>Phục vụ cưới hỏi, đám tiệc, tân gia và lễ cúng.</span></li><li><i class="fa-solid fa-circle-check"></i><span>Trao đổi rõ địa chỉ, thời gian giao hàng trước khi xác nhận.</span></li></ul></div><div class="contact-actions"><a href="tel:0383563137"><i class="fa-solid fa-phone"></i> Gọi 0383 563 137</a><a href="https://zalo.me/0383563137" target="_blank" rel="noopener"><i class="fa-solid fa-comment-dots"></i> Mở Zalo</a></div></aside></div></div></section>
+<section class="section" id="contact"><div class="container"><div class="section-head"><div class="kicker">Kết nối với chúng tôi</div><h2>Liên hệ & Đặt hàng</h2><p>Gọi trực tiếp để được tư vấn và xác nhận đơn hàng.</p></div><div class="contact-wrap"><div class="contact-card"><div class="eyebrow">Heo Quay Thanh Tùng</div><h2>Chúng tôi sẵn sàng phục vụ</h2><div class="contact-line"><i class="fa-solid fa-location-dot"></i><div><small>Địa chỉ</small><strong>Ấp 3, QL60, Xã Mỏ Cày, Vĩnh Long</strong></div></div><div class="contact-line"><i class="fa-solid fa-phone"></i><div><small>Điện thoại đặt hàng</small><strong>0383 563 137<br>0963 533 827</strong></div></div><div class="contact-actions"><a href="tel:0383563137"><i class="fa-solid fa-phone"></i> Gọi ngay</a><a href="https://zalo.me/0383563137" target="_blank" rel="noopener"><i class="fa-solid fa-comment-dots"></i> Zalo</a><a href="https://www.google.com/maps/search/?api=1&query=Ấp+3+QL60+Xã+Mỏ+Cày+Vĩnh+Long" target="_blank" rel="noopener"><i class="fa-solid fa-map-location-dot"></i> Chỉ đường</a></div></div><iframe class="map" title="Bản đồ Heo Quay Thanh Tùng" loading="lazy" src="https://maps.google.com/maps?q=Ấp%203%2C%20QL60%2C%20Mỏ%20Cày%2C%20Vĩnh%20Long&t=&z=13&ie=UTF8&iwloc=&output=embed" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div></section>
+<section class="section alt" id="admin"><div class="container"><div class="section-head"><div class="kicker">Cập nhật nội dung</div><h2>Khu Vực Quản Lý Bài Viết</h2><p>Thêm hình ảnh và tin tức mới để giới thiệu sản phẩm đến khách hàng.</p></div><div class="admin"><div class="admin-head"><h3><i class="fa-solid fa-pen-to-square"></i> Đăng bài / Cập nhật hình ảnh</h3><span class="kicker">Quản lý nội dung</span></div><div class="admin-note"><i class="fa-solid fa-circle-info"></i> Bản HTML tĩnh lưu bài viết trong bộ nhớ trình duyệt của thiết bị hiện tại. Nội dung không tự đồng bộ sang điện thoại/máy tính khác hoặc lên website công khai trên máy chủ. Không nhập thông tin bí mật vào khu vực này.</div><form id="postForm"><div class="form-grid"><div class="field"><label for="postTitle">Tiêu đề bài viết *</label><input id="postTitle" maxlength="100" required placeholder="Ví dụ: Heo quay phục vụ tiệc cưới"></div><div class="field"><label for="postCategory">Danh mục</label><select id="postCategory"><option value="sample">Hình ảnh</option><option value="news">Tin tức</option></select></div><div class="field full"><label for="postImage">Đường dẫn hình ảnh (URL)</label><input id="postImage" type="url" placeholder="https://... (không bắt buộc nếu tải ảnh lên)"></div><div class="field full"><label for="postFile">Hoặc chọn ảnh từ thiết bị</label><input id="postFile" type="file" accept="image/*"><small style="color:#88796d">Ảnh tải lên được lưu trên trình duyệt; nên chọn ảnh dung lượng nhỏ.</small></div><div class="field full"><label for="postContent">Nội dung chi tiết *</label><textarea id="postContent" rows="3" maxlength="1200" required placeholder="Mô tả món ăn, dịch vụ hoặc thông tin mới..."></textarea></div></div><div class="admin-actions"><button class="btn" type="submit"><i class="fa-solid fa-plus"></i> Đăng bài ngay</button><button class="btn btn-light" type="button" id="exportBtn"><i class="fa-solid fa-download"></i> Sao lưu dữ liệu</button><label class="btn btn-light" for="importFile"><i class="fa-solid fa-upload"></i> Khôi phục dữ liệu</label><input id="importFile" type="file" accept="application/json,.json" hidden></div></form><div class="admin-list"><strong><i class="fa-solid fa-list"></i> Bài viết đã đăng</strong><div id="adminList"></div></div></div></div></section>
+</main>
+<footer class="footer"><div class="container"><div class="brand" style="justify-content:center;color:#f3d58e"><span class="brand-mark"><i class="fa-solid fa-fire-burner"></i></span><span>THANH TÙNG<small style="color:#c9ad91">HEO QUAY TRUYỀN THỐNG</small></span></div><p>Ấp 3, QL60, Xã Mỏ Cày, Vĩnh Long · 0383 563 137 · 0963 533 827</p><p>© <span id="year"></span> <strong>Heo Quay Thanh Tùng</strong>. Bản quyền thuộc về Heo Quay Thanh Tùng.</p></div></footer>
+<div class="floating"><a class="float-btn float-call" href="tel:0383563137" aria-label="Gọi điện"><i class="fa-solid fa-phone"></i></a><a class="float-btn float-zalo" href="https://zalo.me/0383563137" target="_blank" rel="noopener" aria-label="Liên hệ Zalo">Zalo</a></div><button class="to-top" id="toTop" aria-label="Lên đầu trang"><i class="fa-solid fa-arrow-up"></i></button>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh"><button id="closeLightbox" aria-label="Đóng">&times;</button><img id="lightboxImage" alt="Ảnh phóng to"></div><div class="toast" id="toast" role="status"></div>
+<script>
+(()=>{
+ const KEY='thanh_tung_posts_v2'; const $=id=>document.getElementById(id); let posts=[]; let selectedImage='';
+ const escapeHTML=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const safeImage=s=>{try{const u=new URL(s,location.href);return ['http:','https:','data:'].includes(u.protocol)?s:''}catch{return ''}};
+ function toast(msg){$('toast').textContent=msg;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),2600)}
+ const orderDate=$('orderDate');if(orderDate){const today=new Date();const localToday=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);orderDate.min=localToday;}
+ $('customerOrderForm').addEventListener('submit',async e=>{e.preventDefault();const form=e.currentTarget; if(!form.reportValidity())return;const val=id=>$(id).value.trim();const phone=val('customerPhone');if(!/^[0-9+().\s-]{8,20}$/.test(phone)){toast('Vui lòng kiểm tra số điện thoại.');$('customerPhone').focus();return;}const lines=['YÊU CẦU ĐẶT HÀNG - HEO QUAY THANH TÙNG','',`Họ tên: ${val('customerName')}`,`Số điện thoại: ${phone}`,`Nhu cầu: ${val('orderProduct')}`,`Kích cỡ / số lượng: ${val('orderSize')||'Chưa xác định'}`,`Ngày giao: ${val('orderDate')}`,`Giờ giao: ${val('orderTime')||'Sẽ trao đổi'}`,`Địa chỉ giao: ${val('orderAddress')}`,`Ghi chú: ${val('orderNote')||'Không có'}`,'','Vui lòng liên hệ xác nhận giá và đơn hàng.'];const message=lines.join('\n');const status=$('orderStatus');status.classList.add('show');status.replaceChildren();const info=document.createElement('div');info.textContent='Đã tạo nội dung yêu cầu đặt hàng. Đang mở Zalo; nếu nội dung chưa được đính kèm tự động, hãy sao chép tin nhắn bên dưới và dán vào cuộc trò chuyện.';const preview=document.createElement('textarea');preview.readOnly=true;preview.value=message;const copy=document.createElement('button');copy.type='button';copy.textContent='Sao chép nội dung đơn hàng';copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(message);copy.textContent='Đã sao chép!';}catch{preview.focus();preview.select();document.execCommand('copy');copy.textContent='Đã sao chép (nếu trình duyệt cho phép)';}});status.append(info,preview,copy);const zaloWindow=window.open('https://zalo.me/0383563137','_blank','noopener');try{await navigator.clipboard.writeText(message);copy.textContent='Đã sao chép nội dung đơn hàng';}catch{}toast('Đã chuẩn bị đơn hàng. Hãy dán nội dung vào Zalo để gửi.');});
 
-    <!-- Header Navigation -->
-    <header>
-        <a href="#" class="logo">
-            <i class="fa-solid fa-drumstick-bite"></i> THANH TÙNG
-        </a>
-        <ul class="nav-links">
-            <li><a href="#about">Giới Thiệu</a></li>
-            <li><a href="#services">Dịch Vụ</a></li>
-            <li><a href="#news">Tin Tức / Ảnh</a></li>
-            <li><a href="#contact">Liên Hệ</a></li>
-        </ul>
-    </header>
-
-    <!-- Hero Section -->
-    <section class="hero">
-        <h1>HEO QUAY THANH TÙNG</h1>
-        <p>Chuyên cung cấp heo quay nguyên con thơm ngon, da giòn rụm cho đám tiệc, hỏi, cưới, cúng khai trương tại Vĩnh Long.</p>
-        <a href="tel:0383563137" class="btn-cta">
-            <i class="fa-solid fa-phone"></i> ĐẶT HÀNG NGAY: 0383 563 137
-        </a>
-    </section>
-
-    <div class="container">
-        <!-- Dịch vụ -->
-        <section id="services">
-            <h2 class="section-title">Dịch Vụ Của Chúng Tôi</h2>
-            <div class="services-grid">
-                <div class="service-card">
-                    <i class="fa-solid fa-fire"></i>
-                    <h3>Heo Quay Nguyên Con</h3>
-                    <p>Đủ kích cỡ từ heo sữa đến heo lớn. Da giòn xốp, thịt ngọt đượm vị đậm đà.</p>
-                </div>
-                <div class="service-card">
-                    <i class="fa-solid fa-ring"></i>
-                    <h3>Đặt Đám Tiệc, Cưới Hỏi</h3>
-                    <p>Phục vụ trọn gói đám cưới, đám hỏi, tân gia, đầy tháng với mâm tiệc chỉn chu.</p>
-                </div>
-                <div class="service-card">
-                    <i class="fa-solid fa-truck-fast"></i>
-                    <h3>Giao Hàng Tận Nơi</h3>
-                    <p>Giao hàng nhanh chóng tận nhà tại Mỏ Cày, Vĩnh Long và các khu vực lân cận.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Thông tin liên hệ -->
-        <section id="contact">
-            <div class="contact-info">
-                <div class="contact-item">
-                    <i class="fa-solid fa-location-dot"></i>
-                    <div>
-                        <h4>Địa Chỉ</h4>
-                        <p>Ấp 3, QL60, Xã Mỏ Cày, Vĩnh Long</p>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <i class="fa-solid fa-phone-volume"></i>
-                    <div>
-                        <h4>Số Điện Thoại</h4>
-                        <p>0383 563 137<br>0963 533 827</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Đăng bài & Hình ảnh (Tích hợp Admin đơn giản) -->
-        <section id="admin" class="post-admin">
-            <h3 style="margin-bottom: 20px;"><i class="fa-solid fa-pen-to-square"></i> Đăng Bài Mới / Cập Nhật Hình Ảnh</h3>
-            <form id="postForm">
-                <div class="form-group">
-                    <label>Tiêu đề bài viết / Hình ảnh</label>
-                    <input type="text" id="postTitle" placeholder="Ví dụ: Mâm heo quay lễ cưới ngày 12/08" required>
-                </div>
-                <div class="form-group">
-                    <label>URL Hình ảnh (Link ảnh)</label>
-                    <input type="url" id="postImage" placeholder="Dán link ảnh tại đây (Ví dụ từ Facebook, Imgur...)" required>
-                </div>
-                <div class="form-group">
-                    <label>Nội dung chi tiết</label>
-                    <textarea id="postContent" rows="4" placeholder="Mô tả món ăn, hình ảnh tiệc..." required></textarea>
-                </div>
-                <button type="submit" class="btn-submit">Đăng Bài Ngay</button>
-            </form>
-        </section>
-
-        <!-- Danh sách bài viết công khai -->
-        <section id="news">
-            <h2 class="section-title">Hình Ảnh & Tin Tức Mới Nhất</h2>
-            <div class="posts-grid" id="postsContainer">
-                <!-- Bài viết mặc định -->
-                <div class="post-card">
-                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" alt="Heo quay">
-                    <div class="post-content">
-                        <h3>Heo quay giòn rụm phục vụ đám cưới</h3>
-                        <p>Hình ảnh mâm heo quay nguyên con chuẩn bị giao cho khách hàng tại Xã Mỏ Cày.</p>
-                        <span class="post-date"><i class="fa-regular fa-clock"></i> Mới cập nhật</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </div>
-
-    <!-- Nút gọi điện nhanh -->
-    <a href="tel:0383563137" class="floating-call" title="Gọi Ngay">
-        <i class="fa-solid fa-phone"></i>
-    </a>
-
-    <footer>
-        <p>&copy; 2026 Heo Quay Thanh Tùng. © Bản Quyền Thuộc Về Heo Quay Thanh Tùng.</p>
-    </footer>
-
-    <!-- JavaScript Xử Lý Đăng Bài & Lưu Trữ -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const postForm = document.getElementById('postForm');
-            const postsContainer = document.getElementById('postsContainer');
-
-            // Lấy danh sách bài viết từ LocalStorage
-            const loadPosts = () => {
-                const posts = JSON.parse(localStorage.getItem('tt_posts')) || [];
-                posts.forEach(post => renderPost(post));
-            };
-
-            // Hiển thị bài viết ra giao diện
-            const renderPost = (post) => {
-                const postHTML = `
-                    <div class="post-card">
-                        <img src="${post.image}" alt="${post.title}" onerror="this.src='https://via.placeholder.com/600x400?text=Heo+Quay+Thanh+Tung'">
-                        <div class="post-content">
-                            <h3>${post.title}</h3>
-                            <p>${post.content}</p>
-                            <span class="post-date"><i class="fa-regular fa-clock"></i> ${post.date}</span>
-                        </div>
-                    </div>
-                `;
-                postsContainer.insertAdjacentHTML('afterbegin', postHTML);
-            };
-
-            // Xử lý sự kiện đăng bài
-            postForm.addEventListener('submit', (e) => {
-                e.preventDefault();
-
-                const title = document.getElementById('postTitle').value;
-                const image = document.getElementById('postImage').value;
-                const content = document.getElementById('postContent').value;
-                const date = new Date().toLocaleDateString('vi-VN');
-
-                const newPost = { title, image, content, date };
-
-                // Lưu vào LocalStorage
-                const posts = JSON.parse(localStorage.getItem('tt_posts')) || [];
-                posts.push(newPost);
-                localStorage.setItem('tt_posts', JSON.stringify(posts));
-
-                // Vẽ bài viết mới ra màn hình
-                renderPost(newPost);
-
-                // Reset Form
-                postForm.reset();
-                alert('Đã đăng bài thành công!');
-            });
-
-            loadPosts();
-        });
-    </script>
-</body>
-</html>
+ function read(){try{const d=JSON.parse(localStorage.getItem(KEY)||'[]');posts=Array.isArray(d)?d.filter(p=>p&&p.id&&p.title&&p.content):[]}catch{posts=[]}}
+ function save(){try{localStorage.setItem(KEY,JSON.stringify(posts));return true}catch(e){toast('Không thể lưu. Ảnh có thể quá lớn, hãy chọn ảnh nhỏ hơn.');return false}}
+ function render(){const host=$('postsContainer');host.querySelectorAll('[data-user-post="true"]').forEach(n=>n.remove());const filter=document.querySelector('.filter.active')?.dataset.filter||'all';const visible=posts.filter(p=>filter==='all'||p.category===filter);visible.forEach(p=>{const article=document.createElement('article');article.className='post-card';article.dataset.userPost='true';article.dataset.category=p.category||'sample';const img=document.createElement('img');img.className='post-image';img.src=safeImage(p.image)||'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80';img.alt=p.title;img.loading='lazy';img.addEventListener('click',()=>openLightbox(img.src));const body=document.createElement('div');body.className='post-body';const h=document.createElement('h3');h.textContent=p.title;const para=document.createElement('p');para.textContent=p.content;const date=document.createElement('span');date.className='post-date';date.innerHTML='<i class="fa-regular fa-clock"></i> '+escapeHTML(p.date||'Mới cập nhật');body.append(h,para,date);article.append(img,body);host.prepend(article)});if(!host.querySelector('.post-card')){const e=document.createElement('div');e.className='empty';e.textContent='Chưa có bài viết trong danh mục này.';host.append(e)}renderAdmin()}
+ function renderAdmin(){const box=$('adminList');box.replaceChildren();if(!posts.length){box.innerHTML='<p style="color:#88796d;font-size:13px;margin-top:12px">Chưa có bài viết do bạn đăng.</p>';return}posts.slice().reverse().forEach(p=>{const row=document.createElement('div');row.className='admin-post';const img=document.createElement('img');img.src=safeImage(p.image)||'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=100&q=60';img.alt='';const info=document.createElement('div');info.className='grow';const title=document.createElement('strong');title.textContent=p.title;const date=document.createElement('small');date.textContent=p.date||'';info.append(title,date);const del=document.createElement('button');del.className='delete';del.type='button';del.innerHTML='<i class="fa-solid fa-trash"></i>';del.setAttribute('aria-label','Xóa '+p.title);del.addEventListener('click',()=>{if(confirm('Bạn có chắc muốn xóa bài viết này?')){posts=posts.filter(x=>x.id!==p.id);if(save())render()}});row.append(img,info,del);box.append(row)})}
+ function openLightbox(src){$('lightboxImage').src=src;$('lightbox').classList.add('open')} $('closeLightbox').onclick=()=>$('lightbox').classList.remove('open');$('lightbox').addEventListener('click',e=>{if(e.target===$('lightbox'))$('lightbox').classList.remove('open')});document.addEventListener('keydown',e=>{if(e.key==='Escape')$('lightbox').classList.remove('open')});
+ $('postFile').addEventListener('change',e=>{const file=e.target.files[0];if(!file){selectedImage='';return}if(!file.type.startsWith('image/')){toast('Vui lòng chọn tệp hình ảnh.');e.target.value='';return}if(file.size>1.5*1024*1024){toast('Ảnh vượt quá 1,5 MB. Vui lòng chọn ảnh nhỏ hơn.');e.target.value='';return}const reader=new FileReader();reader.onload=()=>{selectedImage=reader.result};reader.readAsDataURL(file)});
+ $('postForm').addEventListener('submit',e=>{e.preventDefault();const title=$('postTitle').value.trim(),content=$('postContent').value.trim(),url=$('postImage').value.trim();if(!title||!content)return;let image=selectedImage||safeImage(url);if(url&&!selectedImage&&!image){toast('Đường dẫn ảnh không hợp lệ.');return}posts.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,7),title,content,image,category:$('postCategory').value,date:new Date().toLocaleDateString('vi-VN')});if(save()){render();e.target.reset();selectedImage='';toast('Đã đăng bài thành công trên thiết bị này.')}});
+ document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');render()}));
+ $('exportBtn').onclick=()=>{const blob=new Blob([JSON.stringify(posts,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='sao-luu-heo-quay-thanh-tung.json';a.click();URL.revokeObjectURL(a.href);toast('Đã tạo tệp sao lưu.')};
+ $('importFile').addEventListener('change',e=>{const file=e.target.files[0];if(!file)return;const reader=new FileReader();reader.onload=()=>{try{const data=JSON.parse(reader.result);if(!Array.isArray(data)||!data.every(p=>p&&p.title&&p.content)){throw Error()}if(confirm('Khôi phục sẽ thay thế danh sách bài viết hiện tại. Tiếp tục?')){posts=data.map((p,i)=>({id:String(p.id||Date.now()+i),title:String(p.title).slice(0,100),content:String(p.content).slice(0,1200),image:safeImage(p.image),category:p.category==='news'?'news':'sample',date:String(p.date||'')}));if(save()){render();toast('Đã khôi phục dữ liệu.')}}}catch{toast('Tệp sao lưu không đúng định dạng.')}e.target.value=''};reader.readAsText(file)});
+ $('menuToggle').onclick=()=>$('navlinks').classList.toggle('open');document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>$('navlinks').classList.remove('open')));window.addEventListener('scroll',()=>$('toTop').style.display=window.scrollY>500?'block':'none');$('toTop').onclick=()=>window.scrollTo({top:0,behavior:'smooth'});$('year').textContent=new Date().getFullYear();read();render();
+})();
+</script>
+</body></html>
